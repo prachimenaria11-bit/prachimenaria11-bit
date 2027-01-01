@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png"
+  <img src="https://github.com/prachimenaria11-bit/prachimenaria11-bit/blob/main/Neon%20Developer%20Dreams%20in%20Cyberpunk%20City.png"
        width="100%"
        alt="Prachi Menaria - Cyberpunk Developer Banner"/>
 </p>
