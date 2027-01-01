@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/profile-banner.png"
+       width="100%"
+       alt="Prachi Menaria - Cyberpunk Developer Banner"/>
+</p>
 # 👩‍💻 Prachi Menaria
 
 <p align="center">
